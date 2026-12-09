@@ -1,19 +1,31 @@
-# Hi, I'm Pai Nuñeza
+# 🕸️ Pai Nuñeza
 
-I'm a software and product engineer. I rebuild legacy systems as web applications and write migration tools that preserve the data people rely on. My work spans HR systems, hotel booking, and intellectual property management.
+**Senior Full-Stack Software Engineer · Independent Contractor**
 
-[View my portfolio](https://pai-nuneza.github.io/masterportfolio/)
+I help teams modernize legacy business systems and ship full-stack features. I bring **11+ years of experience** building enterprise applications and APIs, including work with distributed teams and clients in Australia and Europe.
 
-## Selected projects
+**Open to remote contracts, freelance projects, and short-term engagements** · Based in Cebu City, Philippines
 
-| Project | What it does |
+[Portfolio](https://painuneza.netlify.app/) · [LinkedIn](https://www.linkedin.com/in/pailoununeza/)
+
+## How I can help
+
+- **Modernize legacy applications** — move desktop and older web systems to a modern stack while preserving business rules, workflows, and data.
+- **Deliver full-stack features** — take a feature from requirements through release using C#/.NET, REST APIs, and React, Angular, or Vue.
+- **Lead a project or join your team** — plan the work, make technical decisions, review pull requests, and coordinate delivery with stakeholders.
+
+## Selected work
+
+| Engagement | What I delivered |
 | --- | --- |
-| [FoxPro to MySQL Migrator](https://github.com/pai-nuneza/foxprotomysqlmigrator) | A C# and WPF desktop tool that migrates FoxPro databases to MySQL. It maps data types, logs skipped and failed records, and resumes from the last completed table. |
-| [Semantic Search API](https://github.com/pai-nuneza/SemanticSearchAPI) | A .NET Web API demo that uses vector embeddings to find documents by meaning. |
-| [GameVault](https://github.com/pai-nuneza/gamevault) | A video game storefront built with Vue. |
+| **FoxPro modernization** | Led four developers in rebuilding a FoxPro desktop application as a PHP/MySQL web system for a membership organization with 200,000+ members. Designed the data mappings and built a C#/WPF migration tool. |
+| **Australian local government** | Built .NET 10 and React features for animal registration and renewals, including council-branded PDF invoices and batch renewal notices for print providers. |
+| **Enterprise intellectual property** | Implemented C#/.NET services for official fee and due-date calculations and built Vue features for patent and trademark administration. |
 
-## Tools I work with
+## Projects you can explore
 
-**Backend and desktop** · C#, .NET, WPF  
-**Web** · TypeScript, React, Angular, Vue  
-**Data and deployment** · SQL Server, MySQL, Docker
+- [**FoxPro to MySQL Migrator**](https://github.com/pai-nuneza/foxprotomysqlmigrator) — C#/WPF utility with automatic type mapping, CSV logs for skipped or failed records, and resumable migrations.
+- [**Semantic Search API**](https://github.com/pai-nuneza/SemanticSearchAPI) — .NET Web API demo that uses vector embeddings to find documents by meaning.
+- [**GameVault**](https://github.com/pai-nuneza/gamevault) — Vue storefront for browsing video games.
+
+**Core stack** · C#, ASP.NET Core, Entity Framework Core, TypeScript, React, Angular, Vue, SQL Server, MySQL, PHP
