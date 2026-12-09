@@ -9,8 +9,6 @@
 
 **Senior Fullstack Engineer / Product Engineer** · Independent Contractor
 
-## I bring legacy systems back to life.
-
 I help teams modernize legacy business systems and ship full-stack features. I bring **11+ years of experience** building enterprise applications and APIs, including work with distributed teams and clients in Australia and Europe.
 
 **AI-assisted development** · I use Claude Code, OpenAI Codex, and GitHub Copilot to explore codebases, debug issues, draft tests, and support code reviews.
@@ -19,7 +17,7 @@ I help teams modernize legacy business systems and ship full-stack features. I b
 
 [Portfolio](https://painuneza.netlify.app/) · [LinkedIn](https://www.linkedin.com/in/pailoununeza/)
 
-## How I can help
+## I bring legacy systems back to life
 
 - **Modernize legacy applications** — move desktop and older web systems to a modern stack while preserving business rules, workflows, and data.
 - **Deliver full-stack features** — take a feature from requirements through release using C#/.NET, REST APIs, and React, Angular, or Vue.
