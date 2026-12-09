@@ -1,5 +1,5 @@
 <h1 align="center">
-  <img width="960" src="./assets/profile-banner.gif" alt="Pai Nuñeza" />
+  <img width="960" src="./assets/profile-banner.gif" alt="Pai Nuñeza, Senior Fullstack Engineer / Product Engineer" />
 </h1>
 
 <p align="center">
@@ -7,7 +7,7 @@
        alt="C#, .NET, TypeScript, React, Angular, and Vue" />
 </p>
 
-**Senior Full-Stack Software Engineer · Independent Contractor**
+**Independent Contractor**
 
 I help teams modernize legacy business systems and ship full-stack features. I bring **11+ years of experience** building enterprise applications and APIs, including work with distributed teams and clients in Australia and Europe.
 
