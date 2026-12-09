@@ -7,11 +7,13 @@
        alt="C#, .NET, TypeScript, React, Angular, and Vue" />
 </p>
 
-**Independent Contractor**
+**Senior Fullstack Engineer / Product Engineer** · Independent Contractor
 
 ## I bring legacy systems back to life.
 
 I help teams modernize legacy business systems and ship full-stack features. I bring **11+ years of experience** building enterprise applications and APIs, including work with distributed teams and clients in Australia and Europe.
+
+**AI-assisted development** · I use Claude Code, OpenAI Codex, and GitHub Copilot to explore codebases, debug issues, draft tests, and support code reviews.
 
 **Open to remote contracts, freelance projects, and short-term engagements** · Based in Cebu City, Philippines
 
@@ -41,5 +43,3 @@ I help teams modernize legacy business systems and ship full-stack features. I b
 
 **Backend and data** · C#, ASP.NET Core, Entity Framework Core, PHP, SQL Server, MySQL  
 **Frontend** · TypeScript, React, Angular, Vue
-
-**AI-assisted development** · I use Claude Code, OpenAI Codex, and GitHub Copilot to explore codebases, debug issues, draft tests, and support code reviews.
