@@ -1,4 +1,11 @@
-# 🕸️ Pai Nuñeza
+<h1 align="center">
+  <img width="960" src="./assets/profile-banner.gif" alt="Pai Nuñeza" />
+</h1>
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=cs,dotnet,ts,react,angular,vue&amp;perline=6&amp;theme=dark"
+       alt="C#, .NET, TypeScript, React, Angular, and Vue" />
+</p>
 
 **Senior Full-Stack Software Engineer · Independent Contractor**
 
@@ -29,11 +36,6 @@ I help teams modernize legacy business systems and ship full-stack features. I b
 - [**GameVault**](https://github.com/pai-nuneza/gamevault) — Vue storefront for browsing video games.
 
 ## Tech stack
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=cs,dotnet,php,mysql,ts,react,angular,vue&amp;perline=4&amp;theme=dark"
-       alt="C#, .NET, PHP, MySQL, TypeScript, React, Angular, and Vue" />
-</p>
 
 **Backend and data** · C#, ASP.NET Core, Entity Framework Core, PHP, SQL Server, MySQL  
 **Frontend** · TypeScript, React, Angular, Vue
