@@ -1,16 +1,19 @@
-## Hi there 👋
+# Hi, I'm Pai Nuñeza
 
-<!--
-**pai-nuneza/pai-nuneza** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a software and product engineer. I rebuild legacy systems as web applications and write migration tools that preserve the data people rely on. My work spans HR systems, hotel booking, and intellectual property management.
 
-Here are some ideas to get you started:
+[View my portfolio](https://pai-nuneza.github.io/masterportfolio/)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Selected projects
+
+| Project | What it does |
+| --- | --- |
+| [FoxPro to MySQL Migrator](https://github.com/pai-nuneza/foxprotomysqlmigrator) | A C# and WPF desktop tool that migrates FoxPro databases to MySQL. It maps data types, logs skipped and failed records, and resumes from the last completed table. |
+| [Semantic Search API](https://github.com/pai-nuneza/SemanticSearchAPI) | A .NET Web API demo that uses vector embeddings to find documents by meaning. |
+| [GameVault](https://github.com/pai-nuneza/gamevault) | A video game storefront built with Vue. |
+
+## Tools I work with
+
+**Backend and desktop** · C#, .NET, WPF  
+**Web** · TypeScript, React, Angular, Vue  
+**Data and deployment** · SQL Server, MySQL, Docker
