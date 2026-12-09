@@ -28,4 +28,12 @@ I help teams modernize legacy business systems and ship full-stack features. I b
 - [**Semantic Search API**](https://github.com/pai-nuneza/SemanticSearchAPI) — .NET Web API demo that uses vector embeddings to find documents by meaning.
 - [**GameVault**](https://github.com/pai-nuneza/gamevault) — Vue storefront for browsing video games.
 
-**Core stack** · C#, ASP.NET Core, Entity Framework Core, TypeScript, React, Angular, Vue, SQL Server, MySQL, PHP
+## Tech stack
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=cs,dotnet,php,mysql,ts,react,angular,vue&amp;perline=4&amp;theme=dark"
+       alt="C#, .NET, PHP, MySQL, TypeScript, React, Angular, and Vue" />
+</p>
+
+**Backend and data** · C#, ASP.NET Core, Entity Framework Core, PHP, SQL Server, MySQL  
+**Frontend** · TypeScript, React, Angular, Vue
