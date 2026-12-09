@@ -1,5 +1,8 @@
 <h1 align="center">
-  <img width="960" src="./assets/profile-banner.gif" alt="Pai Nuñeza, Senior Fullstack Engineer / Product Engineer" />
+  <picture>
+    <source media="(prefers-reduced-motion: no-preference)" srcset="https://raw.githubusercontent.com/pai-nuneza/pai-nuneza/main/assets/profile-banner.gif" />
+    <img width="960" src="./assets/profile-banner.png" alt="Pai Nuñeza, Senior Fullstack Engineer / Product Engineer" />
+  </picture>
 </h1>
 
 <p align="center">
@@ -17,9 +20,7 @@ I help teams modernize legacy business systems and ship full-stack features. I b
 
 [Portfolio](https://painuneza.netlify.app/) · [LinkedIn](https://www.linkedin.com/in/pailoununeza/)
 
-<h2>
-  <img width="960" src="./assets/legacy-modernization.png" alt="I bring legacy systems back to life" />
-</h2>
+## I bring legacy systems <img width="123" height="28" src="./assets/back-to-life.png" alt="back to life" />
 
 - **Modernize legacy applications** — move desktop and older web systems to a modern stack while preserving business rules, workflows, and data.
 - **Deliver full-stack features** — take a feature from requirements through release using C#/.NET, REST APIs, and React, Angular, or Vue.
